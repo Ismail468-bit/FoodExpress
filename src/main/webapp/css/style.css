@@ -1,0 +1,570 @@
+
+/* =========================
+   1. GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    min-height: 70px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e63946;
+}
+
+.navbar a {
+    color: #333;
+    margin-left: 22px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #e63946;
+}
+
+/* =========================
+   3. HOMEPAGE
+========================= */
+
+.hero {
+    min-height: 400px;
+    background-color: #ffe5e5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 13px 20px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.restaurant-btn,
+.primary-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.restaurant-btn:hover,
+.primary-btn:hover {
+    background-color: #c92d39;
+}
+
+/* =========================
+   4. RESTAURANTS PAGE
+========================= */
+
+.restaurant-page {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.restaurant-page h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.restaurant-page > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.restaurant-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.restaurant-card {
+    background-color: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-card h2 {
+    margin-bottom: 15px;
+}
+
+.restaurant-card p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+/* =========================
+   5. MENU PAGE
+========================= */
+
+.menu-page {
+    width: 100%;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.menu-page h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.menu-page > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.food-card {
+    background-color: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.food-card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.food-card h3 {
+    color: #e63946;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.food-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.food-card button:hover {
+    background-color: #c92d39;
+}
+
+/* =========================
+   6. LOGIN AND SIGNUP
+========================= */
+
+.register-container,
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.register-box,
+.login-box {
+    background-color: white;
+    width: 420px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.register-box h2,
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.register-box > p,
+.login-box > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.register-box label,
+.login-box label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.register-box input,
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.register-box button,
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.register-box button:hover,
+.login-box button:hover {
+    background-color: #c92d39;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link a {
+    color: #e63946;
+    font-weight: bold;
+}
+
+/* =========================
+   7. CART PAGE
+========================= */
+
+.cart-page {
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cart-page h1 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.cart-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+#cart-items {
+    max-width: 850px;
+    margin: auto;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item p {
+    color: #666;
+    margin-top: 8px;
+}
+
+.cart-item button {
+    padding: 8px 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-item button:hover {
+    background-color: #c92d39;
+}
+
+.cart-summary {
+    max-width: 850px;
+    margin: 30px auto 0;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    text-align: right;
+}
+
+.cart-summary h2 {
+    margin-bottom: 20px;
+}
+
+.cart-summary p {
+    margin-bottom: 12px;
+}
+
+.cart-summary h3 {
+    margin: 20px 0;
+    color: #e63946;
+}
+
+.checkout-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background-color: #e63946;
+    color: white;
+    border-radius: 5px;
+}
+
+.checkout-btn:hover {
+    background-color: #c92d39;
+}
+
+/* =========================
+   8. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar a {
+        margin: 5px 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .menu-page,
+    .restaurant-page {
+        padding: 35px 15px;
+    }
+
+    .food-card,
+    .restaurant-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-summary {
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   CHECKOUT PAGE
+========================= */
+
+.checkout-page {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.checkout-page h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.checkout-page > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.checkout-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1050px;
+    margin: auto;
+    text-align: left;
+}
+
+.checkout-form,
+.checkout-summary {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.checkout-summary {
+    width: 350px;
+    max-width: 100%;
+}
+
+.checkout-form h2,
+.checkout-summary h2 {
+    margin-bottom: 25px;
+}
+
+.checkout-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.checkout-form input:not([type="radio"]),
+.checkout-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.checkout-form textarea {
+    resize: vertical;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.payment-option label {
+    margin: 0;
+}
+
+.checkout-note {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.checkout-form button {
+    width: 100%;
+}
+
+.checkout-summary p {
+    margin: 15px 0;
+}
+
+.checkout-summary h3 {
+    color: #e63946;
+    margin-top: 20px;
+}
+
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .checkout-summary {
+        width: 100%;
+    }
+}
+
